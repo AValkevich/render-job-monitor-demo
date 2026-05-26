@@ -1,0 +1,22 @@
+[project]
+name = "render-job-monitor-demo"
+version = "0.1.0"
+description = "Portfolio-safe monitoring demo for long-running render and batch jobs."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+api = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+render-job-monitor-demo = "render_job_monitor_demo.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
